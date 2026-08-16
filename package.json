@@ -1,6 +1,6 @@
 {
   "name": "@siliconvalleyglobal/doc-check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn your README code examples into real tests and prevent documentation rot",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
